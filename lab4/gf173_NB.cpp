@@ -168,3 +168,8 @@ bool fromString(const std::string& s, gfNB173Element& a) {
     }
     return true;
 }
+
+
+bool expFromString(const std::string& s, gfNB173Element& n) {
+    return fromString(std::string(s.rbegin(), s.rend()), n);
+}

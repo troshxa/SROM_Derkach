@@ -31,3 +31,4 @@ bool operator!=(const gfNB173Element& a, const gfNB173Element& b);
 
 std::string toString(const gfNB173Element& a);
 bool fromString(const std::string& s, gfNB173Element& a);
+bool expFromString(const std::string& s, gfNB173Element& n);   // показник: старший біт зліва
